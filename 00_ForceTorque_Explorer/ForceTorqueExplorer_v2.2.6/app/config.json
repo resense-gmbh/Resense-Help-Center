@@ -1,0 +1,53 @@
+{
+    "sys_internal_flags6": false,
+    "sys_internal_flags5": false,
+    "sys_internal_flags4": false,
+    "sys_internal_flags3": false,
+    "sys_internal_flags2": true,
+    "dip-switch-info": {
+    },
+    "sys_internal_flags1": true,
+    "window-height": 1200,
+    "sys_internal_flags0": true,
+    "language": "english",
+    "chart-display-mode": "ALL_AXES",
+    "disable-graphs": false,
+    "window-width": 1920,
+    "window-y": 0,
+    "theme": "light",
+    "data-processing": "ELECTRONICS_MATRIX",
+    "window-maximized": false,
+    "ui.reload-config-enabled": false,
+    "window-x": 0,
+    "sys_internal_flags7": true,
+    "hex-groups": [{
+            "nominal-force": 25.0,
+            "hex": "HEX6",
+            "nominal-torque": 125.0
+        }, {
+            "nominal-force": 25.0,
+            "hex": "HEX8",
+            "nominal-torque": 125.0
+        }, {
+            "nominal-force": 25.0,
+            "hex": "HEX10",
+            "nominal-torque": 125.0
+        }, {
+            "nominal-force": 25.0,
+            "hex": "HEX12",
+            "nominal-torque": 125.0
+        }, {
+            "nominal-force": 50.0,
+            "hex": "HEX21",
+            "nominal-torque": 500.0
+        }, {
+            "nominal-force": 125.0,
+            "hex": "HEX32",
+            "nominal-torque": 2200.0
+        }, {
+            "nominal-force": 150.0,
+            "hex": "HEX44",
+            "nominal-torque": 3000.0
+        }
+    ]
+}
